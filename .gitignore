@@ -1,0 +1,30 @@
+# Segredos — nunca versionar
+.env
+service-account.json
+
+# Fotos brutas coletadas (não publicar imagens, só dados agregados)
+/cphfw/
+/prints_pinterest/
+
+# Ambientes virtuais Python
+.venv/
+.venv-*/
+venv/
+
+# Cache e artefatos Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Pasta antiga (esvaziada na reorganização; mantida só até a limpeza manual dos .venv*)
+/analise_street_style/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Material fora do escopo do repositório (legado, testes antigos, duplicatas)
+/_archive/
+
+# SO
+Thumbs.db
+.DS_Store
